@@ -1,0 +1,6 @@
+{
+  "uuid": "spotify@deep",
+  "name": "Spotify",
+  "description": "Learning project",
+  "shell-version": ["50"]
+}
